@@ -1,0 +1,91 @@
+body { font-family: Arial, sans-serif; max-width:1000px; margin:20px; }
+table { border-collapse: collapse; width:100%; }
+th, td { padding:8px; border:1px solid #ddd; text-align:left; }
+a { text-decoration:none; color:blue; }
+
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body styling */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+/* Login container */
+form {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+}
+
+/* Heading */
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 24px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    text-align: left;
+    color: #444;
+}
+
+/* Inputs and Select */
+input[type="text"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+/* Input focus effect */
+input:focus,
+select:focus {
+    border-color: #4facfe;
+    outline: none;
+    box-shadow: 0px 0px 5px rgba(79, 172, 254, 0.6);
+}
+
+/* Login button */
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    background: linear-gradient(135deg, #3b8ef3, #00c9d9);
+}
+
+/* Small screen responsiveness */
+@media (max-width: 400px) {
+    form {
+        width: 90%;
+    }
+}
